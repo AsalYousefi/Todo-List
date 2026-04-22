@@ -1,0 +1,149 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+:root {
+    --purple : #6C63FF;
+}
+.lightmode { 
+    background-color: #f7f7f7;
+    color: black;
+}
+.darkmode {
+    background-color: #252525 !important;
+    color: #fff;
+}
+
+button {
+    background-color: transparent;
+    border: none;
+}
+input,
+.search-box {
+    border: 1px solid var(--purple);
+}
+input:focus {
+    border: none;
+    outline: none;
+}
+.darkmode-btn {
+    background: var(--purple);
+}
+.popup-btn {
+    background: var(--purple);
+    position: fixed;
+    bottom: 20px;
+    right: 7rem;
+}
+.popup-mode {
+    position: relative;
+}
+.dark-screen {
+    position: absolute;
+    z-index: 10;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background-color: #252525B2;
+}
+.popup {
+    position: absolute;
+    left: 25%;
+    top: 20%;
+    background-color: #f7f7f7;
+    border-radius: 30px;
+    z-index: 100;
+}
+.popup-buttons {
+    height: 35vh;
+
+}
+.apply-btn {
+    color: #fff;
+    background: var(--purple);
+}
+.cancel-btn {
+    border: 1px solid var(--purple);
+    background-color: transparent;
+    color: var(--purple);
+}
+main {
+    min-height: 75vh;
+}
+input[type="search"],
+input[type="text"] {
+    background-color: transparent;
+}
+.checkbox {
+    border: 1px solid var(--purple);
+    width: 26px;
+    height: 26px;
+}
+.checked {
+    background: var(--purple);
+}
+.checkbox > * {
+    color: #fff;
+}
+.darkmode .popup {
+    border: 1px solid #fff;
+}
+input[type="text"] {
+    color: #666666;
+}
+.purple-line {
+    background-color: var(--purple);
+    height: 1px;
+}
+
+.task-icons > * {
+    color: #cdcdcd;
+}
+
+.darkmode .search-box {
+    border: 1px solid #f7f7f7;
+}
+
+.edit-btn:hover {
+    color: var(--purple);
+}
+
+.delete-btn:hover {
+    color: #e50000;
+}
+
+.tasks-list {
+    width: 63%;
+}
+
+.dropdown button {
+    background: var(--purple);
+    color: #fff !important;
+    width: 150px;
+    font-size: 1.1rem;
+}
+
+.darkmode .search-box input {
+    color: #fff;
+}
+
+.darkmode-btn:hover ,
+.popup-btn:hover {
+    background-color: #534cc2;
+}
+
+.dropdown-menu {
+    min-width: 0 !important;
+    width: 100%;
+    border: 1px solid var(--purple);
+    padding: 0 !important;
+}
+
+.dropdown-item {
+    color: var(--purple);
+}
+
+.dropdown-item:hover {
+    background-color: rgba(108, 99, 255, 0.2);
+}
